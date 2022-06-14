@@ -1,4 +1,4 @@
-# HackerRank Team Formation Problem:
+## Question
 
 FC Codelona is trying to assemble a team from a roster of available players. They have a minimum number of players they want to sign and each player needs to have a skill rating within a certain range. Given a list of players skill levels with desired upper and lower bounds, determine how many teams can be created from the list.
 
